@@ -10,6 +10,8 @@ public class ManualBuilder implements IPcBuilder {
         sb = new StringBuilder("== PC MANUÁL ==\n");
     }
 
+
+
     @Override
     public void setCpu(String cpu) {
         // Krok builderu: místo ukládání do objektu Pc zapisujeme do textu.

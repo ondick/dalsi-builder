@@ -5,3 +5,5 @@ public class Pc {
         return "Pc{cpu=" + cpu + ", ram=" + ramGb + "GB, ssd=" + ssdGb + "GB}";
     }
 }
+
+

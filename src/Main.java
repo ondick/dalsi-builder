@@ -5,6 +5,8 @@ public class Main {
         // Director obsahuje "recepty" (postupy sestavení) – například office PC, gaming PC...
         Director d = new Director();
 
+
+
         // 1) Builder, který skládá výsledek jako objekt Pc (data, se kterými může program dál pracovat).
         PcBuilder b1 = new PcBuilder();
 

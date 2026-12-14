@@ -16,6 +16,8 @@ public class Director {
         // Pozn.: Director obvykle nevolá getResult(); to dělá až klient po dokončení receptu.
     }
 
+
+
     // "Recept" na herní PC – stejný postup kroků, jen jiné hodnoty.
     public void buildGamingPc(IPcBuilder b) {
 

@@ -11,6 +11,8 @@ public class PcBuilder implements IPcBuilder {
         pc = new Pc();
     }
 
+
+
     @Override
     public void setCpu(String cpu) {
         // Krok builderu: nastavujeme CPU v objektu Pc.
